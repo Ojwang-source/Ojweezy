@@ -1,0 +1,29 @@
+# ===========================
+# .gitignore
+# Mothers in Education Network
+# ===========================
+
+# Operating System
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Visual Studio / VS Code Insiders
+.vscode/*
+!.vscode/settings.json
+*.suo
+*.user
+.vs/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Environment variables (never commit these)
+.env
+.env.local
